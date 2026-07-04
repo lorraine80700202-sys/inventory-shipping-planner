@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+.streamlit/credentials.toml
+data/app_state.json
+
+video*_frames/
+*.mp4
+
+.DS_Store
+Thumbs.db
